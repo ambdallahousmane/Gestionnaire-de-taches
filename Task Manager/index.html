@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestionnaire de tâches</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Gestionnaire de tâches</h1>
+
+<div class="task-input">
+
+<input type="text" id="taskInput" placeholder="Entrer une tâche">
+
+<select id="priority">
+<option value="haute">Haute</option>
+<option value="moyenne">Moyenne</option>
+<option value="basse">Basse</option>
+</select>
+
+<button id="addBtn">Ajouter</button>
+
+</div>
+
+<div class="filters">
+<button onclick="filterTasks('all')">Toutes</button>
+<button onclick="filterTasks('active')">En cours</button>
+<button onclick="filterTasks('completed')">Terminées</button>
+</div>
+
+<ul id="taskList"></ul>
+
+<p id="counter"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
